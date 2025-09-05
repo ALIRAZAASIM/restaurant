@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.contact {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 30px;
+  height: 87%;
+}
+.contact .left-cont img {
+  height: 550px;
+  margin-top: 50px;
+}
+.contact .right-cont {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  gap: 20px;
+  animation: right-cont 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+@keyframes right-cont {
+  0% {
+    -webkit-transform: translateX(1000px);
+    transform: translateX(1000px);
+    opacity: 0;
+  }
+  100% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.contact .right-cont h1 {
+  font-size: 50px;
+}
+.contact .right-cont input {
+  width: 400px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(49, 39, 39, 0.219);
+}
+.contact .right-cont textarea {
+  width: 400px;
+  padding: 30px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(49, 39, 39, 0.219);
+}
+.contact .right-cont button {
+  width: 200px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid rgba(49, 39, 39, 0.219);
+  font-family: "roboto";
+  background-color: rgba(62, 62, 231, 0.801);
+}
+.contact .right-cont button:hover {
+  background: black;
+  color: white;
+  transform: scale(0.9);
+  transition: all 0.5s;
+}
+@media (max-width: 992px) {
+  .contact {
+    gap: 20px;
+  }
+  .contact .right-cont h1 {
+    font-size: 35px;
+  }
+  .contact .right-cont input,
+  .contact .right-cont textarea {
+    max-width: 100%; /* expand to fit smaller screens */
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .contact {
+    flex-direction: column; /* stack image and form */
+    align-items: center;
+    text-align: center;
+  }
+  .contact .right-cont h1 {
+    font-size: 28px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .contact .right-cont h1 {
+    font-size: 22px;
+  }
+  .contact {
+    gap: 15px;
+    padding: 10px;
+  }
+}
